@@ -1,0 +1,5 @@
+{
+  "name": "Supabase IoT Dashboard",
+  "description": "A real-time dashboard to monitor distance measurements from IoT devices, built with Angular and connected to a Supabase backend.",
+  "requestFramePermissions": []
+}
